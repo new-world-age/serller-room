@@ -2,6 +2,8 @@
 
 > Web3 social, built on Stellar. Your wallet is your identity — post, follow, and tip creators in real XLM.
 
+![Serller Logo](public/serller-logo.png)
+
 Serller is a social network where a Stellar wallet **is** your account. No passwords, no seed-phrase forms — connect [Freighter](https://www.freighter.app), sign a challenge (SEP-53), and you're in. Posts, likes, comments, and follows live in a fast off-chain database, while the things that should be verifiable go on-chain: **XLM tips** (native Stellar payments) and **content notarization** (a Soroban contract that proves authorship).
 
 - 🔐 **Wallet identity** — sign in with your Stellar public key; private keys never leave your wallet
